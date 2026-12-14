@@ -1,0 +1,5 @@
+order_id,order_date,region,product,amount
+201,03/02/2026,North,LAPTOP,INR 45000
+202,11/02/2026, South ,Phone,"36,000"
+203,18/02/2026,,Tablet,22000
+204,25/02/2026,West,headphones,5000

@@ -1,0 +1,15 @@
+🧹 Power Query Cleaning
+
+I combined 3 messy sales files into one clean table.
+
+🔹 Different column names and date formats
+🔹 Blank rows, duplicates and extra spaces
+🔹 Currency text inside number columns
+
+With a folder query, new files can be cleaned with one refresh.
+
+My takeaway: clean once, record the steps, and reuse them.
+
+GitHub: [your repo link]
+
+#PowerQuery #PowerBI #Excel #DataCleaning #DataAnalytics #BTech #AIandDS

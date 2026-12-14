@@ -1,0 +1,8 @@
+Sales report - January,,,,
+Order ID,Order Date,Region,Product,Amount
+101,2026-01-05, north ,Laptop,"45,000"
+102,2026-01-09,SOUTH,phone,18000
+,,,,
+103,2026-01-15,East,Tablet,"₹22,000"
+103,2026-01-15,East,Tablet,"₹22,000"
+104,2026-01-28,west ,Headphones,2500
